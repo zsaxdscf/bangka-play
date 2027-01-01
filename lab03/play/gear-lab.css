@@ -1,0 +1,41 @@
+/* Keep the WebGL framebuffer, HUD and hit-testing in the same rectangle. */
+#stage.gearFrame{top:50%;transform-origin:0 50%;transform:translateY(-50%) scale(var(--gearScale));box-shadow:0 0 0 1px #bf955454,0 8px 48px #060402a6}
+body:has(#stage.gearFrame){background:radial-gradient(ellipse at center,#35271c,#171411 74%)}
+.gearLab:not(.touch) #gearDrop::after{content:"X";position:absolute;bottom:-.16em;right:-.13em;font:700 .5em/1 var(--sans);border:1px solid #e2b37d;background:#291d15;padding:.2em .4em;border-radius:3px}
+.gearLab:not(.touch) .gearKit button::before{content:attr(data-number);position:absolute;top:3px;left:5px;font:700 max(10px,12em)/1 var(--sans);color:#ffd89c}
+.gearLab :is(#wallet,#journalOpen,#swapSet,#dayClock,#quest,#cameraOpen,#framing,#cityOpen,#hint,#art,#full){display:none!important}
+.gearLab #profile{pointer-events:none}
+.gearLab #peopleOpen{pointer-events:none}
+.gearLab #profile::after{content:"廟埕・物件試作";display:block;position:absolute;left:1em;top:4.65em;font:800 max(12px,15em)/1.4 var(--cap);color:#ffdf9e;padding:.14em .7em;background:linear-gradient(100deg,#711f17ed,#3f2118e6);border-left:2px solid #f3be63;white-space:nowrap}
+.gearLab #gearBar{position:absolute;left:calc(var(--l) + 217em);right:calc(var(--r) + 102em);top:var(--t);display:flex;align-items:center;justify-content:center;gap:9em;pointer-events:none;color:#ffebc3}
+.gearKit,.gearModes{display:flex;align-items:stretch;overflow:hidden;background:#1b1714ea;box-shadow:0 3em 8em #1b09075c;border:1px solid #e6bd7e;border-radius:8em}
+.gearKit{flex:1;max-width:300em}
+.gearModes{flex:0 0 auto}
+#gearBar .gearKit button{flex:1;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1em;min-height:max(46px,54em);border-right:1px solid #c494604c;position:relative}
+#gearBar .gearKit button:last-child{border-right:0}
+.gearKit svg{width:36em;height:23em;min-width:26px;min-height:16px;filter:drop-shadow(0 1px 1px #000)}
+.gearKit span{font:700 max(12px,14.6em)/1.12 var(--sans);white-space:nowrap}
+#gearBar .gearKit button.next{background:#794b26aa;box-shadow:inset 0 -3em #ffc769}
+#gearBar .gearKit button[aria-pressed=true]{background:#175247;box-shadow:inset 0 -3em #83f4bf}
+#gearBar .gearKit button.used{filter:grayscale(.9);color:#bfb9ab}
+#gearBar .gearKit button.used svg{opacity:.34}
+#gearBar .gearKit button.used::after{position:absolute;content:"";top:31%;left:21%;width:58%;height:2px;transform:rotate(-24deg);background:#d79678}
+#hud #gearBar .gearModes button,#hud #gearReset{font:800 max(13px,16em)/1 var(--cap);padding:0 .68em;min-width:44px;min-height:max(44px,2.7em);white-space:nowrap}
+#gearBar .gearModes button[aria-pressed=true]{background:linear-gradient(#ffde94,#dc9d49);color:#3a2114;text-shadow:none}
+#hud #gearReset{border:1px solid #f1cb93;border-radius:2em;background:#221913e8}
+#gearBar button:active,#gearDrop:active{filter:brightness(1.35)}
+#hud #gearDrop{position:absolute;right:calc(var(--r) + 218 * var(--u));bottom:calc(var(--b) + 44 * var(--u));width:max(44px,2.23em);height:max(44px,2.23em);border:1px solid #f5c887;border-radius:50%;font:900 max(20px,23em)/1 var(--cap);background:#302119de;box-shadow:0 2px 4px #180e0d88,inset 0 0 0 2px #281810,inset 0 0 0 3px #b07f48}
+#hud #gearDrop:disabled{opacity:.58}
+#gearInfo{position:absolute;left:calc(var(--l) + 131em);right:calc(var(--r) + 222em);bottom:var(--b);margin:auto;max-width:360em;min-height:54em;display:grid;align-content:center;justify-items:center;gap:3em;padding:6em 10em 9em;background:linear-gradient(90deg,transparent,#201713e8 9%,#201713e8 91%,transparent);text-align:center;pointer-events:none;text-shadow:0 1px 2px #180f09}
+#gearInfo b{font:900 max(15px,19em)/1.16 var(--cap);color:#ffdc94}
+#gearInfo span{font:600 max(12px,13.5em)/1.26 var(--sans);color:#fff2d5;text-wrap:balance}
+#gearInfo i{position:absolute;bottom:0;left:12%;height:3em;width:76%;background:#84ebbc;transform-origin:left}
+#gearInfo.warn b{color:#ffb28a}
+#gearInfo.warn i{background:#fc845a}
+.gearLab.small #sound{display:none}
+.gearLab.small #gearBar{left:calc(var(--l) + 202em);right:calc(var(--r) + 52em);gap:6em}
+.gearLab.small #gearBar .gearModes button,.gearLab.small #gearReset{padding-inline:.4em}
+.gearLab.small #profile::after{top:4.16em}
+.gearLab .gearSheet a{min-height:2.55em;display:flex;align-items:center;padding:.45em .4em;font:700 max(13px,16em)/1.25 var(--sans);color:#ffe6ba;text-underline-offset:.28em}
+.gearLab .gearSheet p{font-size:max(14px,18em)}
+.gearLab .gearSheet :is(button,a){min-height:42px}
