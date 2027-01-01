@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>艋舺拳路・實機示範</title>
+<link rel="icon" href="art/mark.svg">
+<link rel="stylesheet" href="play/film-player.css">
+<script defer src="play/film-player.js"></script>
+<style>
+*{box-sizing:border-box}
+body{background:radial-gradient(ellipse at top,#293732,#101a19 80%);color:#ffebbd;margin:0;min-height:100svh;display:grid;place-items:center;font:16px/1.64 system-ui,sans-serif}
+main{width:min(100%,1120px);padding:max(14px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-bottom:1rem}
+h1{font:800 clamp(26px,3.7vw,46px)/1.33 "DFKai-SB","Noto Serif TC",serif;letter-spacing:.08em;margin:0}
+small{letter-spacing:.15em;color:#f2c384;font-size:14px}
+a{color:inherit;text-underline-offset:.28em;white-space:nowrap}
+header a{padding:.4em 1em;background:#9a3526;border:1px solid #e3ba76;color:#fff1cf;font-weight:700;text-decoration:none}
+nav{display:flex;align-items:center;gap:1em}
+nav a:not(:last-child){border:0;background:none;text-decoration:underline;padding-inline:0;color:#ffda97}
+@media(max-width:540px){nav{flex-direction:column-reverse;gap:0;font-size:.9rem}}
+video{width:100%;max-height:71svh;display:block;aspect-ratio:16/9;background:black;outline:1px solid #bd9b65}
+footer{font-size:.94rem;margin-top:1em}
+p{margin:0}
+@media(max-width:550px){footer{align-items:start;flex-direction:column}}
+@media(max-height:500px) and (orientation:landscape){main{padding-block:6px}header{padding-bottom:7px}h1,footer{display:none}video{max-height:calc(100svh - 63px)}}
+</style></head><body>
+<main>
+<header><div><small>第一回　甘蔗錢</small><h1>艋舺拳路</h1></div><nav><a href="opening.html">看序章</a><a href="art/longshan.jpg">廟口全景</a><a href="art/main-hall.jpg">大殿全景</a><a href="./">進入遊戲</a></nav></header>
+<div class="film">
+<video controls playsinline preload="metadata" poster="art/demo.jpg" data-file="play/demo.mp4" aria-label="艋舺拳路三十秒實機遊玩"></video>
+<noscript><a href="play/demo.mp4">播放戰鬥示範</a></noscript>
+</div>
+<footer><p>實機片段剪輯。阿泉在廟口扛人、替阿桂補書袋，接著破鐵架、閃震地。片尾可看大殿與舊照對讀。</p><a download="艋舺拳路-實機.mp4" href="play/demo.mp4">下載實機影片</a></footer>
+</main></body></html>

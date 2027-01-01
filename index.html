@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>甘蔗錢｜艋舺拳路・手機試玩</title>
+<meta name="description" content="昭和十一年，艋舺龍山寺。放學後的阿泉本來只想幫阿桂捆甘蔗，卻得一路追到西街，把攤子明早的進貨錢討回來。">
+<meta name="theme-color" content="#231816">
+<meta property="og:title" content="艋舺拳路・第一回　甘蔗錢">
+<meta property="og:description" content="1936 年的臺北。和同學解開七科謎題、搭菊元的流籠、聽新公園的放送，替艋舺的街坊討回工錢。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="art/overture.jpg">
+<meta property="og:locale" content="zh_TW">
+<meta name="robots" content="noindex,nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="icon" href="art/mark.svg">
+<link rel="stylesheet" href="play/stage.css">
+<link rel="stylesheet" href="play/gallery.css">
+<link rel="stylesheet" href="play/journal.css">
+<link rel="stylesheet" href="play/journey.css">
+<link rel="stylesheet" href="play/opening.css">
+<link rel="stylesheet" href="play/work.css">
+<link rel="stylesheet" href="play/indoors.css">
+<link rel="stylesheet" href="play/sound.css">
+<link rel="stylesheet" href="play/showa.css">
+<link rel="stylesheet" href="play/lessons.css?v=28">
+<link rel="stylesheet" href="play/practicals.css?v=07bc717c31">
+<link rel="stylesheet" href="play/swimming.css?v=9a33a59177">
+<link rel="stylesheet" href="play/kiku.css">
+<link rel="stylesheet" href="play/cabinet.css">
+<link rel="stylesheet" href="play/cane.css">
+<link rel="preload" as="image" href="art/faces.png">
+<link rel="preload" as="image" href="taisho/art/faces.webp">
+<link rel="preload" as="image" href="art/fabric.webp">
+<link rel="preload" as="image" href="art/garden.webp">
+<link rel="preload" as="image" href="taisho/art/tiles.webp">
+<link rel="stylesheet" href="play/field-day.css?v=2de163cd75">
+<link rel="stylesheet" href="play/street-gear.css?v=c97c5200bd45">
+</head>
+<body>
+<main id="stage" aria-label="艋舺拳路・廟口少年">
+ <canvas id="view" tabindex="0" aria-label="艋舺龍山寺。拖曳或用方向鍵移動，J 出拳、K 踢腿、L 格擋、E 拾取、空白鍵絕招。"></canvas>
+ <canvas id="effects" aria-hidden="true"></canvas>
+ <div id="hud">
+  <section id="profile" aria-label="阿泉的狀態">
+   <div class="hpbox">
+    <div class="identity"><b>阿泉</b><span id="count"></span></div>
+    <div class="life"><i class="loss"></i><i id="life"></i></div>
+    <div class="power"><i id="power"></i></div>
+   </div>
+   <button class="head" id="peopleOpen" type="button" aria-label="人物簿" title="查看人物與交情"><canvas id="avatar" width="128" height="128"></canvas></button>
+   <button type="button" id="wallet" aria-label="錢袋與攤位"><i class="coin"></i><b id="money">0</b><span>錢</span></button>
+   <button id="friend" hidden type="button" aria-label="和阿桂閒談"><canvas id="friendHead" width="72" height="72"></canvas><span><strong id="mate">阿桂</strong><span class="smallLife"><i></i></span></span></button>
+  </section>
+  <button id="journalOpen" type="button" aria-keyshortcuts="M" aria-label="街圖、人物、委託、武學、配招與試煉" title="街圖、人物、委託、武學、配招與試煉（M）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5L9 3L15 5L22 3V19L15 21L9 19L2 21ZM9 3V19M15 5V21"/></svg><b>街圖</b><i hidden></i></button>
+  <button id="cityOpen" type="button" aria-label="臺北市街圖與案簿" title="臺北市街圖與案簿（T）" aria-keyshortcuts="T"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="14" cy="14" r="11"/><path d="M21 6l-4 11-11 5 5-12Z"/><path fill="currentColor" d="M11 10l6 7-11 5Z"/></svg><b>臺北</b></button>
+  <button id="dayClock" type="button" title="時刻、課表與街坊作息（N）" aria-keyshortcuts="N">
+   <svg aria-hidden="true" viewBox="0 0 24 24"><g class="rays"><circle cx="12" cy="12" r="5.2"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.4 2.4m11.2 11.2L20 20M4 20l2.4-2.4M17.6 6.4L20 4"/></g><path class="moon" d="M18 18A9.7 9.7 0 0 1 8 3a9.65 9.65 0 1 0 10 15ZM17 4l1.2 2.9L21 8l-2.8 1.1L17 12l-1.1-2.9L13 8l2.9-1.1Z"/></svg><span></span><b></b>
+  </button>
+  <button id="swapSet" type="button" hidden aria-keyshortcuts="R" aria-label="切換配招"><b>甲・廟口</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7H21L16 2M21 17H3L8 22"/></svg></button>
+  <button id="quest" type="button" aria-label="任務帶路">
+    <span id="number">壹</span><span class="titles"><span id="area">龍山寺廟埕</span><b id="mission">趕走赤巾仔</b></span>
+    <svg viewBox="0 0 28 28" id="flag" aria-hidden="true"><circle cx="14" cy="14" r="11.5" stroke="currentColor" fill="none"/><path d="M18 5L17 17L8 22L11 11Z" fill="currentColor"/><path d="M18 5L17 17L11 11Z" fill="#d35131"/></svg>
+    <span id="left"></span>
+    <span id="boss" hidden><i></i></span>
+  </button>
+  <div id="tools">
+   <button id="cameraOpen" type="button" class="tool" title="大殿全景與舊照（G）" aria-label="大殿全景與舊照" aria-keyshortcuts="G"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 9H9L12 5H20L23 9H30V27H2Z"/><circle cx="16" cy="17.5" r="5.7"/><path d="M25 13H26"/></svg><b>大殿</b></button>
+   <button type="button" id="framing" class="tool" aria-keyshortcuts="V" hidden><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="13" cy="13" r="9"/><path d="M20 20L28 28M9 13H17"/><path id="closer" d="M13 9V17"/></svg><b>近景</b></button>
+   <button type="button" id="sound" class="tool" aria-label="全部靜音" title="全部靜音，分開調整請進暫停選單"><svg viewBox="0 0 32 32"><path d="M4 12H9L16 6V26L9 20H4Z"/><path class="hear" d="M21 11Q25 16 21 21 M25 7Q32 16 25 25"/><path class="mute" d="M21 12L29 20 M21 20L29 12"/></svg></button>
+   <button type="button" id="full" class="tool" aria-label="切換全螢幕" title="全螢幕"><svg viewBox="0 0 32 32"><path d="M5 12V5H12M20 5H27V12M5 20V27H12M20 27H27V20"/></svg></button>
+   <button type="button" id="pause" class="tool" aria-label="暫停與招式說明" title="暫停與招式說明（Esc）"><svg viewBox="0 0 32 32"><path stroke-width="4" d="M11 7V25M21 7V25"/></svg></button>
+  </div>
+  <div id="joy" aria-label="拖曳移動"><span></span><span></span><span></span><span></span><i></i></div>
+  <div id="actions" role="group" aria-label="出招">
+    <button type="button" id="putDown" hidden data-key="putDown" aria-label="放下物件" title="放下物件（X）"><b>放</b><kbd>X</kbd></button>
+    <button type="button" id="art" hidden aria-label="武學招式"><b>靠</b><span></span><kbd>Q</kbd></button>
+    <button type="button" id="take" data-key="take" aria-label="拾取與互動"><b>拾</b><kbd>E</kbd></button>
+    <button type="button" id="guard" data-key="guard" aria-label="按住格擋，移動中閃身"><b>架</b><kbd>L</kbd></button>
+    <button type="button" id="kick" data-key="kick" aria-label="踢腿"><b>腿</b><kbd>K</kbd></button>
+    <button type="button" id="fist" data-key="fist" aria-label="出拳，可按住連打"><b>拳</b><kbd>J</kbd></button>
+    <button type="button" id="ult" data-key="ult" aria-label="絕招，燕子穿簾"><b>絕</b><kbd>空白</kbd></button>
+  </div>
+  <div id="walkTools" hidden>
+   <button type="button" id="recenter" title="視角回正（R）"><b>回正</b></button>
+   <button type="button" id="hideHud" title="隱藏介面（H）"><b>淨景</b></button>
+  </div>
+  <button type="button" id="showHud" hidden aria-label="顯示操作介面"><b>顯示</b></button>
+  <div id="hint" role="status"></div>
+  <div id="banner" hidden></div>
+  <div id="combo" hidden><b>1</b><span>連擊</span></div>
+  <button id="waypoint" hidden type="button" aria-label="帶路"></button>
+ </div>
+ <div id="layer" hidden></div>
+ <div id="intro">
+   <div class="cover"><div class="place">昭和十一年　臺北・龍山寺町</div><h1>艋舺拳路</h1><div class="line"><i id="loading"></i></div><p id="loadingText" role="status">序章　廟埕的聲音</p><button type="button" hidden id="retry">重新載入</button> <a id="movieFallback" hidden href="show.html">實機示範</a> <a id="shortFilm" hidden href="opening.html">遊戲片頭</a></div>
+ </div>
+</main>
+<noscript>請啟用 JavaScript 後開啟遊戲。</noscript>
+<script src="core.js"></script>
+<script src="play/syllabus.js?v=28"></script>
+<script src="play/practicals.js?v=f6878d198c"></script>
+<script src="play/lessons.js?v=780fccda1d"></script>
+<script src="play/almanac.js?v=28"></script>
+<script src="taisho/river.js"></script>
+<script src="taisho/plan.js"></script>
+<script src="taisho/motion.js"></script>
+<script src="taisho/sprites.js?v=8d2072a32fa7"></script>
+<script src="fx/cuts.js"></script>
+<script src="play/foley.js?v=24"></script>
+<script src="sfx.js"></script>
+<script src="taisho/roof-light.js"></script>
+<script src="taisho/projection.js"></script>
+<script src="taisho/shaders.js?v=22"></script>
+<script src="taisho/engine.js?v=22"></script>
+<script src="taisho/geometry.js"></script>
+<script src="taisho/carving.js"></script>
+<script src="taisho/roofs.js"></script>
+<script src="taisho/halls.js"></script>
+<script src="taisho/temple.js"></script>
+<script src="taisho/market.js"></script>
+<script src="taisho/town.js"></script>
+<script src="taisho/cast.js"></script>
+<script src="taisho/birds.js"></script>
+<script src="taisho/paths.js"></script>
+<script src="taisho/showa-streets.js?v=23"></script>
+<script src="taisho/wards.js"></script>
+<script src="play/world.js?v=23"></script>
+<script src="play/street-gear.js?v=b14d9f99b857"></script>
+<script src="play/props.js?v=e497778cea43"></script>
+<script src="play/tactics.js"></script>
+<script src="play/fight.js?v=db907ce6066f"></script>
+<script src="play/story.js?v=9bc502321cac"></script>
+<script src="play/saga.js"></script>
+<script src="play/evidence.js?v=27"></script>
+<script src="play/city.js"></script>
+<script src="play/controls.js?v=ecd3573caf15"></script>
+<script src="play/interface.js?v=472dd9faeab9"></script>
+<script src="play/ink.js?v=d88ba3a245bf"></script>
+<script src="play/scenes.js"></script>
+<script src="play/chart.js"></script>
+<script src="play/guide.js"></script>
+<script src="play/dojo.js?v=41eac4dedf"></script>
+<script src="play/training.js"></script>
+<script src="play/handwork.js"></script>
+<script src="play/bond.js"></script>
+<script src="play/album.js?v=23"></script>
+<script src="play/book.js"></script>
+<script src="play/portraits.js"></script>
+<script src="play/routines.js?v=28"></script>
+<script src="play/daybook.js?v=28"></script>
+<script src="play/smalltalk.js?v=4a8d09847c"></script>
+<script src="play/keepsakes.js"></script>
+<script src="play/errands.js"></script>
+<script src="play/neighbours.js?v=0186785f6b"></script>
+<script src="play/cane-paper.js"></script>
+<script src="taisho/cane-rooms.js"></script>
+<script src="play/morning.js"></script>
+<script src="play/opening.js"></script>
+<script src="taisho/finishes.js?v=23"></script>
+<script src="taisho/specimens.js"></script>
+<script src="taisho/roof-materials.js"></script>
+<script src="taisho/roof-kit.js"></script>
+<script src="taisho/roof-monuments.js"></script>
+<script src="taisho/roof-city.js"></script>
+<script src="taisho/terrace.js?v=23"></script>
+<script src="taisho/showa-rooms.js"></script>
+<script src="taisho/interior.js"></script>
+<script src="play/visits.js?v=28"></script>
+<script src="play/pool-match.js?v=25"></script>
+<script src="play/pool-cast.js?v=f142776835"></script>
+<script src="play/pool-art.js?v=26"></script>
+<script src="play/swimming.js?v=39a736b34b"></script>
+<script src="play/school.js?v=28"></script>
+<script src="play/kiku.js"></script>
+<script src="play/kiku-reader.js"></script>
+<script src="play/objects.js"></script>
+<!-- cabinet:bundle -->
+<script src="play/cabinet.js"></script>
+<script src="play/emporium.js"></script>
+<script src="play/catalogue.js"></script>
+<script src="play/interiors.js?v=28"></script>
+<script src="play/requests.js?v=28"></script>
+<script src="play/score.js"></script>
+<script src="play/sound-desk.js"></script>
+<script src="play/day-bench.js?v=64e8ac490b"></script>
+<script src="play/field-day.js?v=26c41b12c4d1"></script>
+<script src="play/main.js?v=d9f18a8f2c"></script>
+</body>
+</html>

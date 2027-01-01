@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>白鷺案史料簿｜昭和十一年的臺北</title>
+<meta name="theme-color" content="#182f2a">
+<meta name="description" content="跟著《艋舺拳路》的阿泉從幸町北二中走到榮町菊元百貨，對讀昭和十一年臺北的校史、街景、老照片與遊戲實景。">
+<link rel="canonical" href="https://bangka-fists.zsaxdscf.chatgpt.site/city-notes.html">
+<link rel="icon" href="seal.svg" type="image/svg+xml">
+<link rel="stylesheet" href="taisho/folio.css">
+<style>
+main{overflow:visible}
+.intro{background:#183830;color:#fff1c8;padding:clamp(2rem,4vw,4rem) 0 clamp(1.8rem,4vw,3.8rem);border-bottom:3px solid var(--gold)}
+.intro .wide{display:grid;grid-template-columns:1.15fr 1fr;gap:5vw;align-items:center}
+.intro small,.entry small{letter-spacing:.17em;font:700 15px/1.5 var(--book)}
+.intro h1{margin:.18em 0 .38em;font-size:clamp(34px,4.42vw,58px)}
+.intro p{color:#fff5dc;max-width:33em;margin:.8rem 0 1.6rem}
+.sheet{padding:7px;border:1px solid #e6c1889c;display:block;transform:rotate(1deg);box-shadow:0 12px 19px #070d084a}
+.sheet img{width:100%;height:auto}
+.still{position:relative;display:block;border:1px solid #ac905c;box-shadow:0 6px 14px #2714001c;overflow:hidden;background:#182f2a;font:700 14px/1.5 var(--book);text-decoration:none}
+.still img{width:100%;height:auto;aspect-ratio:16/9}
+.still span{position:absolute;left:0;bottom:0;padding:.42em 1em;color:#ffebbe;background:#132f29ee;border:1px solid #e1af6977;border-width:1px 1px 0 0;letter-spacing:.07em}
+.still:hover span,.still:focus-visible span{background:#872e18}
+.intro .still{outline:1px solid #e8c98c80;outline-offset:6px}
+.entry .still{margin:0 0 24px}
+.entry figure .still{margin-bottom:13px}
+.entry figure .still img{border:0;box-shadow:none}
+#place1,#place2{align-self:start}
+.hours{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;margin:0 0 13px}
+.hours input{position:absolute;width:1px;height:1px;opacity:0;bottom:12px}
+.hours label{grid-row:2;min-height:46px;cursor:pointer;padding:8px 2px;background:#dfcc9e;text-align:center;letter-spacing:.08em;color:#402f21;font:700 16px/1.38 var(--book)}
+.hours time{display:block;font:600 13px/1.42 Georgia,serif;letter-spacing:.07em}
+.hours input:checked+label{color:#fff1cc;background:#80341d}
+.hours input:focus-visible+label{outline:3px solid var(--leaf);outline-offset:1px}
+.entry .hours .still{grid-row:1;grid-column:1/-1;display:none;margin:0}
+.hours input:checked+label+.still{display:block}
+.mapPair{display:grid;grid-template-columns:1.45fr 1fr;align-items:center;gap:max(28px,5vw)}
+.intro .read{padding:11px 21px;background:#f1d292;color:#242c1f;display:inline-flex;font:700 17px/1.3 var(--book);text-decoration:none;border-radius:3px}
+.entry{margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4.7vw,74px);align-items:center;padding:clamp(33px,5.5vw,72px) 0;border-bottom:1px solid #a4875979}
+.entry h2{margin:.27em 0;font-size:clamp(25px,2.77vw,36px)}
+.entry small{color:var(--seal)}
+.entry .ref{font-size:14px;color:var(--leaf);margin-top:1.15em;line-height:2.08}
+.ref a{display:inline-block;margin:0 1.12em .15em 0}
+.entry figcaption{color:#684a33;margin-top:9px;font-size:14px;line-height:1.74}
+.entry figure img{border:1px solid #b4986e;box-shadow:0 6px 14px #27140018;width:100%}
+.roomPair{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.entry .roomPair .still{margin:0}
+.entry .roomPair span{font-size:clamp(12px,1.1vw,14px);padding:.28em .7em}
+.entry .enter{display:inline-block;text-decoration:none;background:var(--leaf);border:1px solid var(--leaf);color:#fff1c8;padding:.6em 1.18em;font:700 17px/1.45 var(--book);border-radius:3px;letter-spacing:.06em}
+.entry .enter:hover,.entry .enter:focus-visible{background:#852f1b}
+.entry .card{background:#eee3c9;padding:9% 7%;border:1px solid #b99868;box-shadow:inset 0 0 0 5px #f4ebd2,inset 0 0 0 6px #b69a64}
+.card h3{border-bottom:3px double #826e4c;padding-bottom:.6em;margin-bottom:.35em;letter-spacing:.15em;font-size:clamp(20px,2.2vw,28px)}
+.card p{display:flex;gap:1.4em;align-items:center;margin:0;padding:1em 0;border-bottom:1px solid #74513148;font:700 clamp(15px,1.46vw,19px)/1.5 var(--book)}
+.card b{min-width:4em;color:#842d1a}
+.card span{display:block;margin-top:1.2em;color:var(--dull);font-size:14px}
+#place7 .enter{margin-top:.32em}
+#roof .enter{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:.2em 0 .75em;line-height:1.3}
+#roof .enter span{font:500 13px/1.44 var(--book);color:#edd79e}
+@media(max-width:400px){#roof .enter{padding:.74em .9em;font-size:15px}#roof .enter span{font-size:12px}}
+#roof .ref a{margin-right:.96em}
+#roof label{font-size:clamp(13px,2.65vw,16px)}
+#roof .still img{display:block}
+#kiku-dining{grid-column:1/-1;border-top:1px solid #a98951;padding-top:20px;scroll-margin-top:84px}
+#kiku-dining h3{color:var(--leaf);letter-spacing:.065em;font-size:clamp(21px,2.4vw,29px);margin:.15em 0 .54em}
+#kiku-dining .printPair{display:grid;gap:clamp(14px,2.6vw,40px);grid-template-columns:320fr 408fr;align-items:start}
+#kiku-dining figure{margin:0;order:0}
+#kiku-dining img{display:block;height:auto}
+#kiku-dining figcaption b{display:inline-block;font-size:1em;line-height:1.32;background:#7f3123;color:#fff7df;margin-right:.55em}
+#kiku-dining figure+figure figcaption b{background:#1d453b}
+@media(max-width:660px){#kiku-dining .printPair{grid-template-columns:1fr}}
+.endNote{padding:46px 0 68px}
+.endNote p{font-size:15px;max-width:61em}
+@media(max-width:750px){.intro .wide,.entry,.mapPair{grid-template-columns:1fr}.intro .still{margin:5px}.mapPair .sheet{transform:none}.still span{font-size:13px}.entry .still{margin-bottom:18px}.intro .sheet{transform:none}.entry figure{order:-1}.entry{gap:26px}.entry .card{padding:8%}.nav nav{gap:13px}.nav a{font-size:14px}.intro h1{letter-spacing:.04em}}
+@media(max-width:440px){.nav nav{gap:10px}.nav a{font-size:13px}.nav>div{column-gap:6px}}@media(max-width:369px){.nav nav{gap:8px}.nav a{font-size:12px}}
+</style>
+</head>
+<body id="top">
+<header class="nav"><div><a class="back" href="./?chapter=2">回白鷺案</a><nav aria-label="史料簿導覽"><a href="#place6">北二中</a><a href="#place7">菊元</a><a href="#broadcast">放送</a><a href="#museum">館內</a><a href="#map">地圖</a><a href="taisho-notes.html">龍山寺</a></nav></div></header>
+<main>
+<section class="intro"><div class="wide">
+<div><small>艋舺拳路　／　白鷺案史料簿</small><h1>七點一刻的白鷺</h1>
+<p>昭和十一年（1936）六月十七日，星期三。阿泉剛從幸町放學。廟口的甘蔗攤、大稻埕的茶行、新公園的冰攤，三處相隔好幾條街。要是沒有人帶錶，怎麼知道三筆車錢是同一刻交出去的？</p>
+<a class="read" href="./?chapter=2">從第二回上街查案　→</a></div>
+<a class="still" href="art/walk-temple.jpg"><img src="art/walk-temple.jpg" width="1440" height="810" fetchpriority="high" alt="黃昏，阿泉和阿桂走回龍山寺廟埕。"><span>遊戲實景　／　艋舺龍山寺　↗</span></a>
+</div></section>
+<div class="wide">
+<section class="entry" id="place6">
+<figure><a class="still" href="art/showa-school.jpg"><img src="art/showa-school.jpg" width="1440" height="810" loading="lazy" alt="二層校舍前留出開闊的操場，從校門望向正面的玄關。"><span>遊戲實景　／　北二中　↗</span></a><div class="roomPair"><a class="still" href="art/showa-class.jpg"><img src="art/showa-class.jpg" width="1440" height="810" loading="lazy" alt="木製課桌排成行，黑板上寫著今天的課題。"><span>早自習　↗</span></a><a class="still" href="art/showa-pool.jpg"><img src="art/showa-pool.jpg" width="1440" height="810" loading="lazy" alt="午後，北二中游泳池的水面映出天光。"><span>放學後的泳池　↗</span></a></div><figcaption>校門、長排窗戶、校舍和操場的關係取材自舊照。課桌、黑板、池畔和步行距離配合俯視鏡頭重新安排。</figcaption></figure>
+<div><small>幸町六十五番地　／　臺北州立臺北第二中學校</small><h2>阿泉的學校，最早在艋舺</h2>
+<p>北二中是今天的成功高中。1922 年創校時，第一批學生借用艋舺祖師廟上課。1925 年，學生搬進幸町的新校舍。校內有臺灣學生，也有日本學生。</p>
+<p>1926 年 7 月，學校啟用游泳池。校史記下了學生要通過的二十五公尺測驗。故事裡，佐藤直也怕的偏偏是把臉埋進水裡。在教室上完課，下午到泳池陪他練換氣。</p>
+<p>遊戲裡週一至週六上午可以到北二中上課。村上老師在課堂上出題，七科共七十題。放學後，在教室後排找文火幫忙刻回程圖，或到茶行、博物館、菊元等地接街坊委託。七組委託另有二十一題，解完不計點名。兩種題目在謎題簿分開收藏。</p>
+<p>阿泉、師生和委託人均為虛構人物。課表、社團時間、對話、收據和練習用的街圖都是遊戲創作。校史、建築、展覽與票券的參考資料列在各節。</p>
+<p>圖畫課與歷史課的舊照拼片，取自下方的博物館、總督府與臺北橋照片。歷史課「湊不成的抽獎券」參照臺史博典藏，練習用的購物金額是虛構的。放送課題採用白鷺案的劇情節目單。</p>
+<p class="ref"><a href="https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&amp;rno=2020.006.0139">臺史博藏臺灣博覽會資料與菊元百貨兌換券</a><a href="https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&amp;rno=2004.020.0109.0003">臺史博藏臺北橋明信片</a><a href="https://www.president.gov.tw/Page/45">總統府建築沿革</a><a href="https://cksh100.cksh.tp.edu.tw/wp-content/uploads/doc/cg254/%E4%B8%96%E7%B4%80%E6%88%90%E5%8A%9F%28%E4%B8%8A%E5%86%8A%29.pdf#page=50">校史裡的水泳場</a></p>
+<p>遊戲另有水泳大會。和直也比誰先摸到對岸，或找水泳部的三位同學試試水中對決。對決項目、選手和比賽規則均為遊戲創作。</p>
+<a class="enter" href="./?walk=school">去北二中上課　→</a> <a class="enter" href="./?walk=swim">水中對決　→</a> <a class="enter" href="./?walk=swim&amp;event=race">25 公尺競速　→</a>
+<p class="ref"><a href="https://www.cksh.tp.edu.tw/about/%E6%A0%A1%E5%8F%B2/">成功高中校史</a><a href="https://cksh100.cksh.tp.edu.tw/wp-content/uploads/doc/cg254/%E4%B8%96%E7%B4%80%E6%88%90%E5%8A%9F%28%E4%B8%8A%E5%86%8A%29.pdf#page=46">戴寶村〈臺北州立臺北第二中學校簡史〉，PDF</a><a href="https://tm.ncl.edu.tw/article?u=005_001_0000358831">國家圖書館藏 1931 年校園照片</a></p></div>
+</section>
+<section class="entry" id="place7">
+<div><small>榮町　／　菊元百貨店</small><h2>搭「流籠」上樓</h2>
+<p>菊元在 1932 年開店，原本六層，1935 年加到七層。從街角仰望，最上面兩層向後退。地面有大玻璃櫥窗，裡頭的商品明碼標價，還有讓顧客搭乘的電梯。想幫文火的阿嬤找布，先認一認紙袋上的「榮」字。</p>
+<p>站到斜角大門前，先看門上三扇一組的窗，再沿著屋簷看向兩邊。左側的窗廊向前折出，右邊接著較矮的街屋。招牌上的「榮」字，轉彎處都收成圓頭。到屋頂看看，還能在哪裡找到它？</p>
+<p>外觀參考李火增的街角照片和<a href="https://note.com/hiroyuki_shima/n/n29aca8661769">島裕之拍攝的菊元特展</a>。窗廊進深、街屋間距、外牆和燈牌的顏色按畫面推估。</p>
+<a class="enter" href="./?walk=kiku-front">街角看全景　→</a> <a class="enter" href="./?walk=kiku-front&amp;compare=1">並排看舊照　→</a>
+<p>先看<a href="kikumoto.html#kikumoto/summer">菊元的海水浴櫥窗</a>和<a href="kikumoto.html#tie">大阪領帶櫃的陳列</a>。翻到<a href="kikumoto.html#curry/hankyu">昭和十一年的大阪</a>，還能查到咖哩配咖啡的價錢。圖錄收了 37 幅圖，可放大查看原頁和出處。</p>
+<p><a href="kikumoto.html#lunch">五樓食堂的炸豬排飯</a>見於 1934 年的報導。<a href="kikumoto.html#curry">咖哩飯</a>在當年臺北已有記載。<a href="https://digitalarchives.tw/Exhibition/4524/1.html">數位典藏展覽</a>提到菊元食堂有咖哩飯，尚未找到菊元當年的菜單佐證。遊戲借用東京銀座的試吃照。</p>
+<p>在<a href="collection.html#tie">立體圖錄</a>裡，把菊元的藍點領帶翻過來，找紙袋上的日期戳。再拿<a href="collection.html#watch">精工舍小座鐘</a>對照正背兩面的實物照。十四件模型各有出處，標明哪些是菊元實物，哪些是同類物件或後期樣本。</p>
+<p>樓層綜合不同年份的報刊及員工回憶。櫃位、售價、遊覽印和每日十點至二十點的營業時間皆為遊戲設定。搭流籠到<a href="#roof">屋頂展望臺</a>，看兩張從菊元拍的繪葉書。</p>
+<a class="enter" href="kikumoto.html#kikumoto">翻開百貨圖錄　→</a> <a class="enter" href="collection.html">立體圖錄・十四件</a> <a class="enter" href="./?walk=kiku">走進菊元　→</a>
+<p class="ref"><a href="https://tcmb.culture.tw/zh-tw/detail?id=20260812000001&amp;indexCode=BOCH_CountryCulture_11">國家文化記憶庫〈菊元百貨店〉</a><a href="https://www.csat.org.tw/userfiles/A3%20%E6%9D%8E%E7%8E%89%E7%91%9B%20%E5%85%A8%E6%96%87.pdf#page=11">李玉瑛研究引述的樓層回憶，PDF</a><a href="https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&amp;rno=2005.002.0068.0002">臺史博藏菊元紙袋</a><a href="https://tm.ncl.edu.tw/article?u=001_002_0000362116">國家圖書館藏榮町夜景</a></p></div>
+<figure><div class="hours" role="group" aria-label="選一個時段看菊元街角"><input type="radio" name="scene" id="hour-kiku" checked><label for="hour-kiku">午後<time datetime="15:31">15:31</time></label><a class="still" href="art/showa-kiku.jpg?v=23"><img src="art/showa-kiku.jpg?v=23" width="1440" height="810" loading="lazy" alt="菊元斜角正門、層層退縮的窗廊、金色榮字圓招牌和右邊較矮的街屋。"><span>遊戲實景　／　菊元百貨　↗</span></a>
+<input type="radio" name="scene" id="hour-dusk"><label for="hour-dusk">黃昏<time datetime="18:22">18:22</time></label><a class="still" href="art/showa-dusk.jpg?v=23"><img src="art/showa-dusk.jpg?v=23" width="1440" height="810" loading="lazy" alt="薄暮裡，從街上看得到菊元百貨的晚霞和窗燈。"><span>遊戲實景　／　菊元百貨　↗</span></a>
+<input type="radio" name="scene" id="hour-dark"><label for="hour-dark">夜晚<time datetime="19:31">19:31</time></label><a class="still" href="art/showa-dark.jpg?v=23"><img src="art/showa-dark.jpg?v=23" width="1440" height="810" loading="lazy" alt="深藍的天色下，百貨公司的商標、各樓層和門口亮著暖燈。"><span>遊戲實景　／　菊元百貨　↗</span></a>
+<input type="radio" name="scene" id="hour-shut"><label for="hour-shut">閉店<time datetime="20:31">20:31</time></label><a class="still" href="art/showa-shut.jpg?v=23"><img src="art/showa-shut.jpg?v=23" width="1440" height="810" loading="lazy" alt="閉店後，鐵柵門拉下，街上的路燈仍然亮著。"><span>遊戲實景　／　菊元百貨　↗</span></a></div><div class="roomPair"><a class="still" href="art/showa-floor.jpg?v=23"><img src="art/showa-floor.jpg?v=23" width="1440" height="810" loading="lazy" alt="四樓布料櫃陳列多色布匹。"><span>四樓布料櫃　↗</span></a><a class="still" href="art/showa-roof.jpg"><img src="art/showa-roof.jpg" width="1440" height="810" loading="lazy" alt="傍晚從菊元屋頂望向臺北市街。"><span>屋頂展望台　↗</span></a></div><figcaption>選時段看開店時的櫥窗和閉店後的街燈。遊戲的「並排看舊照」採用<a href="taisho/archive/kikumoto-1940.jpg">李火增所攝的菊元街角</a>。照片攝於 1940 年皇紀二千六百年慶典，比故事晚四年。模型取其建築輪廓，略去當年的慶典裝飾。<a href="https://commons.wikimedia.org/wiki/File:The_Kikumoto_in_2600th_Anniversary_Celebrations_of_the_Japanese_Empire.jpg">維基共享資源原圖與公有領域標記</a></figcaption></figure>
+<div id="kiku-dining">
+<small>史料對照　／　五樓</small>
+<h3>圓燈下的菊元食堂</h3>
+<div class="printPair">
+<figure><a href="kikumoto.html#lunch"><img src="art/kikumoto/hall.webp" loading="lazy" width="320" height="229" alt="老照片中，一排排座椅延伸到食堂深處，圓燈從橫梁間垂下。"></a>
+<figcaption><b>菊元老照片</b>拍攝年未詳。從兩旁柱子的直條護牆往上看，找找大梁之間的圓燈。圖見<a href="https://www.thenewslens.com/article/60258">胡文青的菊元專欄</a>。</figcaption></figure>
+<figure><a href="art/showa-hall.jpg"><img src="art/showa-hall.jpg" width="1440" height="810" loading="lazy" alt="遊戲重建的五樓食堂，走道兩旁有電扇、白石桌和靠背椅。"></a>
+<figcaption><b>遊戲重建</b>白石桌和電扇取材自 1934 年《臺灣婦人界》的記述。桌數、走道寬度和海報位置配合遊戲調整。<a href="kikumoto.html#curry/taste">看東京的咖哩試吃櫃</a>。</figcaption></figure>
+</div></div>
+</section>
+<section class="entry" id="roof">
+<div><small>榮町　／　菊元屋上</small><h2>欄杆外的臺北</h2>
+<p>先找欄杆上那盞像碗的燈。臺大圖書館藏有兩張從菊元拍的繪葉書，一張<a href="https://dl.lib.ntu.edu.tw/s/postcard/item/41340">望向總督府</a>，另一張<a href="https://dl.lib.ntu.edu.tw/s/postcard/item/41457">望向觀音山</a>。兩張的前景都留著燈座和橫欄。換個方向，紅磚塔樓便換成了層層屋瓦和山影。</p>
+<p>沿著總督府右邊的大道看，找找路旁的樹列。回到「城內全景」，左邊樹梢上露出的是博物館的圓頂。想看清楚柱廊，可以切到「博物館」，用兩指拉近。點倍率就能回到原來的視角。</p>
+<p><a href="https://digitalarchives.tw/Exhibition/4524/1.html">數位典藏展覽〈與西方文明相遇〉</a>提到增建的七樓有展望臺和喫茶室。<a href="https://www.koryu.or.jp/Portals/0/images/publications/magazine/2015/2/02_02.pdf#page=9">片倉佳史的榮町散策</a>則記述五樓的食堂和喫茶室。兩者記載可能分屬不同時期，1936 年的配置仍待查證。</p>
+<p>圓窗塔屋參考<a href="https://old.lungshan.org.tw/lungshan/eBooks/031.pdf#page=27">後人繪製的菊元建築透視圖</a>。為了在手機上看清地標，遊戲調整了距離、朝向和建築比例。花磚、盆栽、長椅、望遠鏡、喫茶室的配置和河上帆船是場景設計。</p>
+<p class="ref"><a href="https://tm.ncl.edu.tw/article?u=005_001_0000358962">國家圖書館〈臺北城內一帶鳥瞰〉</a><a href="https://collections.culture.tw/Object?RNO=MjAwMS4wMDguMDE1MQ&amp;SYSUID=11">臺史博藏新公園博物館與檳榔樹林繪葉書</a>
+<a href="https://openmuseum.tw/muse/digi_object/9d008f454dfe9795929527f01e0d37e0">開放博物館〈臺灣總督府鳥瞰圖〉</a><a href="https://www.president.gov.tw/qrcode/10c">總統府建築戰前與戰後的差異</a></p></div>
+<figure><div class="hours" role="group" aria-label="從菊元屋頂向不同方向眺望">
+<input type="radio" name="viewpoint" id="roof-deck" checked><label for="roof-deck">展望臺<time datetime="17:32">17:32</time></label><a class="still" href="art/showa-rooftop.jpg?v=23"><img src="art/showa-rooftop.jpg?v=23" width="1440" height="810" loading="lazy" alt="阿泉站在展望臺上，左邊塔屋和右邊紅旗上都能看到圓形的榮字店徽。"><span>遊戲實景　／　展望臺　↗</span></a>
+<input type="radio" name="viewpoint" id="roof-park"><label for="roof-park">新公園<time datetime="14:42">14:42</time></label><a class="still" href="art/showa-roof-museum.jpg"><img src="art/showa-roof-museum.jpg" width="1440" height="810" loading="lazy" alt="檳榔樹映襯著博物館的列柱，圓頂在陽光下泛著綠光。"><span>遊戲實景　／　新公園　↗</span></a>
+<input type="radio" name="viewpoint" id="roof-tower"><label for="roof-tower">總督府<time datetime="19:18">19:18</time></label><a class="still" href="art/showa-roof-tower.jpg"><img src="art/showa-roof-tower.jpg" width="1440" height="810" loading="lazy" alt="晚風裡，總督府塔樓的窗格和大道兩旁的路燈亮了。"><span>遊戲實景　／　總督府　↗</span></a>
+<input type="radio" name="viewpoint" id="roof-hill"><label for="roof-hill">觀音山<time datetime="17:33">17:33</time></label><a class="still" href="art/showa-roof-river.jpg"><img src="art/showa-roof-river.jpg" width="1440" height="810" loading="lazy" alt="隔著街屋望向淡水河，遠處是觀音山。"><span>遊戲實景　／　觀音山　↗</span></a>
+</div><a class="enter" href="./?walk=roof">上屋頂看晚霞　→<span>獨立遊覽存檔</span></a><figcaption>選一處看遊戲實景，點圖放大。在屋頂點「取景」可用雙指拉近，放大後拖曳構圖，單點回到角色。<a href="art/showa-roof.jpg">看城內全景</a>。<br>菊元屋頂也曾架起放送設備。臺大典藏的<a href="https://dl.lib.ntu.edu.tw/s/photo/item/3185208">1934 年放送現場照片</a>裡，看得見圓桌和方格地磚。遊戲裡春子的「聽見臺北」是虛構委託。</figcaption></figure>
+</section>
+<section class="entry" id="broadcast">
+<div><small>新公園　／　放送亭</small><h2>聽見口琴的最後一聲</h2>
+<p>臺北放送局在 1928 年啟用。1934 年，新公園多了一座放送亭。四面都有格柵，人在公園裡走，不必買收音機也聽得見。放送也被殖民政府用來宣傳政策。</p>
+<p>白鷺案裡的口琴聲，靈感來自 1925 年六月十七日的試播節目。那一年，龍山寺、大稻埕、新公園都設過收聽處。遊戲借用了那份老節目表的幾個時刻。阿雪的證詞、春子採訪的街聲和 1936 年的播出內容都是故事創作。</p>
+<p class="ref"><a href="https://taipeihrtour.gov.taipei/home/zh-tw/news/2274302">臺北市政府談新公園裡的廣播</a><a href="https://miniculturaltrips.gov.taipei/News_Content.aspx?n=0DA7E7A7A1EA5C19&amp;s=34843FE4B9A00358&amp;sms=337199328131CB54">臺北市文化局的放送亭照片</a><a href="https://www.228.org.tw/exhibitions/regular/2021-06-23">二二八國家紀念館放送亭資料</a><a href="https://musiccollege.tnua.edu.tw/File/Archive/F5-B7-50-EC-3E-65-AA-86-5F-A8-3F-12-6A-12-AE-61.pdf#page=59">《關渡音樂學刊》第十八期，頁 59 的收聽地點</a><a href="https://musiccollege.tnua.edu.tw/File/Archive/F5-B7-50-EC-3E-65-AA-86-5F-A8-3F-12-6A-12-AE-61.pdf#page=70">頁 70 的 1925 年節目表</a></p></div>
+<div class="card"><h3>1925 年六月十七日　試播</h3><p><b>上午 11:15</b>唱片、講演、新聞</p><p><b>下午 2:15</b>唱片、口琴、新聞</p><p><b>晚間 7:15</b>唱片、童謠齊唱與獨唱</p><span>歷史節目表節錄。時間採當地時刻。</span></div>
+</section>
+<section class="entry">
+<div id="place1"><a class="still" href="art/walk-tea.jpg"><img src="art/walk-tea.jpg" width="1440" height="810" loading="lazy" alt="茶行前的車伕與揀茶竹篩。"><span>遊戲實景　／　大稻埕　↗</span></a><small>大稻埕　／　茶行亭仔腳</small><h2>阿綢為什麼不能停手？</h2>
+<p>製茶前，得先把黃葉、雜枝從好茶裡一片片挑出來。茶行按量計酬，停半天手就少半天收入。亭仔腳也是女工交朋友、互通消息的地方。阿綢的工錢簿和遊戲裡的酬金是故事設定。</p>
+<p class="ref"><a href="https://women.nmth.gov.tw/?p=2035">臺史博《臺灣女人》談揀茶女</a><a href="#tea-shop">到茶行裡看看</a></p></div>
+<div id="place2"><a class="still" href="art/walk-baoan.jpg"><img src="art/walk-baoan.jpg" width="1440" height="810" loading="lazy" alt="保安宮的重簷、燈籠和左右兩側的街屋。"><span>遊戲實景　／　大龍峒　↗</span></a><small>大龍峒　／　保安宮</small><h2>看兩班師傅留下的手路</h2>
+<p>保安宮正殿在大正六年重修，陳應彬和郭塔分掌左右兩側，這種競技叫「對場」。兩邊的尺度相應，細部卻各有做法。遊戲把這種看差異的眼力，借給了辨識白鷺印的刻印師傅。</p>
+<p class="ref"><a href="https://taiwangods.moi.gov.tw/Religious_Culture/html/cultural/3_0011.aspx?i=52">內政部臺灣宗教文化地圖</a><a href="https://tcmb.culture.tw/zh-tw/detail?id=637735&amp;indexCode=Culture_Place">李乾朗談保安宮對場</a></p></div>
+</section>
+<section class="entry" id="tea-shop">
+<figure><a class="still" href="art/inside-tea.jpg"><img src="art/inside-tea.jpg" width="1440" height="810" loading="lazy" alt="茶行的窗影落在木地板上，竹篩和天平分列兩邊。"><span>遊戲實景　／　永樂茶行　↗</span></a><figcaption>窗下留了一壺茶。左邊是揀茶桌，右邊是秤茶的地方。</figcaption></figure>
+<div><small>大稻埕　／　永樂町</small><h2>替夥計包一份六兩的茶</h2>
+<p>老照片裡，女工圍著竹篩，低頭一片片挑茶。阿泉坐不住，站著幫一回忙。先從茶葉裡揀出硬梗，再把好茶送到天平上。看哪頭的秤盤低，就知道還要添一點，還是得舀回來。</p>
+<p>永樂茶行是虛構的店家。茶罐、秤具、店裡的格局和這筆六兩的訂單都是為遊戲設計的。</p>
+<a class="enter" href="./?walk=tea">到茶行幫忙　→</a>
+<p class="ref"><a href="https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&amp;rno=2004.021.0677.0013">臺史博典藏的揀茶影像</a></p></div>
+</section>
+<section class="entry" id="place3">
+<figure><a class="still" href="art/walk-office.jpg"><img src="art/walk-office.jpg" width="1440" height="810" loading="lazy" alt="總督府新廳舍的紅磚與白色拱廊。"><span>遊戲實景　／　總督府　↗</span></a><a href="taisho/archive/port-gov.jpg"><img src="taisho/archive/port-gov.jpg" width="3251" height="2141" loading="lazy" alt="總督府塔樓和外牆拱廊，從廣場斜望。"></a><figcaption>約 1920 年代，攝影者不詳。<a href="https://www.loc.gov/resource/gdcwdl.wdl_02880/">美國國會圖書館</a>　<a href="https://commons.wikimedia.org/wiki/File:C._1920_to_1929_Office_of_the_Governor-General_of_Taiwan.jpg">原檔與公有領域標記</a></figcaption></figure>
+<div><small>城內　／　總督府</small><h2>去年秋天的報紙</h2><p>玩家看見的總督府新廳舍落成於 1919 年。站在這排紅磚拱廊外，陳筆還記得去年秋天賣報紙時，人潮怎樣往新公園去。</p>
+<p>1935 年的臺灣博覽會在新公園設了第二會場。到了故事裡的六月，博覽會已經結束。陳筆的報攤、稿件和他記得的那些乘客，是為白鷺案寫的人與事。</p>
+<p class="ref"><a href="https://www.president.gov.tw/Page/89">總統府建築沿革</a><a href="https://www.th.gov.tw/Epaper_Content/236/6838/">國史館臺灣文獻館談臺灣博覽會</a></p></div>
+</section>
+<section class="entry" id="place4">
+<div><small>新公園　／　博物館</small><h2>從樹影之間看圓頂</h2><p>隔著一片空地，棕櫚樹幹把博物館的正面切成幾段。遊戲保留入口的三角山牆、柱列和背後的圓頂。為了讓人看見柱廊和進行追逐，調開了前排樹木。</p><p>博物館舊照拍在故事約六年前，當時公園裡還沒有放送亭。遊戲另參考放送亭照片，重畫石座和四面格柵。人力車停在哪裡，則是故事的安排。</p><p class="ref"><a href="#museum">走進中央大廳</a><a href="https://commons.wikimedia.org/wiki/File:View_of_the_Taiwan_Governor_Museum_1930-10.jpg">相片來源與公有領域標記</a></p></div>
+<figure><a class="still" href="art/walk-park.jpg"><img src="art/walk-park.jpg" width="1440" height="810" loading="lazy" alt="傍晚，市民聚在新公園的放送亭旁。"><span>遊戲實景　／　新公園　↗</span></a><a href="taisho/archive/port-museum.jpg"><img src="taisho/archive/port-museum.jpg" width="2048" height="1427" loading="lazy" alt="隔著前方的棕櫚樹望向總督府博物館。"></a><figcaption>1930 年 10 月，臺灣總督府博物館。李補先生，國立臺灣博物館典藏。攝影者不詳。</figcaption></figure>
+</section>
+<section class="entry" id="museum">
+<figure><a class="still" href="art/inside-lobby.jpg"><img src="art/inside-lobby.jpg" width="1440" height="810" loading="lazy" alt="阿泉站在中央大廳圓形地磚前，正對通向二樓的階梯。"><span>遊戲實景　／　中央大廳　↗</span></a><div class="roomPair"><a class="still" href="art/inside-dome.jpg"><img src="art/inside-dome.jpg" width="1440" height="810" loading="lazy" alt="從大廳往上看，彩繪玻璃放射狀地圍成一圈。"><span>仰望穹頂　↗</span></a><a class="still" href="art/inside-animal.jpg"><img src="art/inside-animal.jpg" width="1440" height="810" loading="lazy" alt="動物室的木框玻璃櫃裡陳列帝雉和臺灣黑熊。"><span>動物室　↗</span></a></div><figcaption>遊戲把東西兩翼縮成四個展區，保留中央樓梯和二樓迴廊。玻璃色彩、花紋和展櫃依遊戲視角重繪。</figcaption></figure>
+<div><small>新公園　／　臺灣總督府博物館</small><h2>一進大廳，先抬頭</h2>
+<p>腳下是拼花地面，頭頂是透光的彩繪玻璃。這裡就是今天的國立臺灣博物館。想找那隻長尾巴的帝雉，阿泉該往哪裡走？</p>
+<p>重建展室採用 1925 年 5 月 30 日的配置，距故事已有十一年。一樓東翼看歷史，西翼看地質礦物與南洋文物。上樓往東是原住民族文物，往西才是動物室。遊戲採用今日的族群稱呼。</p>
+<p>館方繪葉書裡看得到帝雉、排灣族酒杯與藤編器物。遊戲依展室主題挑了九件，當天各櫃實際陳列的物件仍難確定。虎旗依摹本重繪，輿圖採用原圖局部。</p>
+<a class="enter" href="./?walk=museum">進博物館看展　→</a>
+<p class="ref"><a href="https://file.moc.gov.tw/Download.ashx?icon=.pdf&amp;n=NGNmNDhkYjAtY2M3NC00MGY2LWI2Y2EtZjE0ZmU5YmY3YmM5LnBkZg%3D%3D&amp;u=LzAwMS9VcGxvYWQvT2xkRmlsZXMvQWRtaW5VcGxvYWRzL2ZpbGVzLzIwMTkxMi80Y2Y0OGRiMC1jYzc0LTQwZjYtYjZjYS1mMTRmZTliZjdiYzkucGRm#page=28">林一宏《臺博本館修建史之再檢視（一）》頁 28 表 1，PDF</a><a href="https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&amp;rno=2002.007.1256">臺史博藏《臺灣總督府博物館繪葉書第一集》</a><a href="https://commons.wikimedia.org/wiki/File%3A%E5%BA%B7%E7%86%99%E8%87%BA%E7%81%A3%E8%BC%BF%E5%9C%96.jpg">《康熙臺灣輿圖》圖檔與公有領域標記</a></p></div>
+</section>
+<section class="entry" id="place5">
+<figure><a class="still" href="art/walk-bridge.jpg"><img src="art/walk-bridge.jpg" width="1440" height="810" loading="lazy" alt="臺北橋跨過淡水河。畫面右邊是大稻埕碼頭，左邊是三重埔橋頭。"><span>遊戲實景　／　臺北橋　↗</span></a><a href="taisho/archive/port-iron.jpg"><img src="taisho/archive/port-iron.jpg" width="778" height="508" loading="lazy" alt="從低處沿著河面望向臺北橋，鋼架橋跨逐一向遠處縮小。"></a><figcaption>臺北橋鐵橋舊影，拍攝年份與作者不詳。<a href="https://commons.wikimedia.org/wiki/File:Taipei_Bridge_(1925)_3.jpg">原檔與公有領域標記</a></figcaption></figure>
+<div><small>大稻埕與三重埔　／　臺北橋</small><h2>橋通了十一年，還有人搭船嗎？</h2><p>1925 年六月十八日上午十點，臺北橋鐵桁架橋舉行通車典禮。從大稻埕踏上橋面，穿過一座座鋼桁架，對岸就是三重埔。1932 年的影像裡，還能看到橋邊的渡船。故事把時間推到 1936 年，讓阿福伯說說拉車的人多了，坐船的人去了哪裡。</p><p>為了讓玩家能步行往返，遊戲把河寬縮短，以四跨表現鐵橋。橋頭街屋和泊船的位置由美術推想。<a href="./?walk=bridge">走一趟臺北橋</a>，或是<a href="./?walk=bridge&amp;compare=1">從河面對照舊影</a>。</p><p class="ref"><a href="https://tcmb.culture.tw/zh-tw/detail?id=474147&amp;indexCode=Culture_Object">國家文化記憶庫的橋與船</a><a href="https://tcmb.culture.tw/zh-tw/detail?id=483003&amp;indexCode=Culture_Object">臺師大《臺北橋留影》館藏說明，黃皓陽撰</a>　<a href="https://collections.culture.tw/ncop_collectionsweb/Collection?GID=M6MHMRMSMPMAMRMLME">國家攝影文化中心館藏與橋史</a></p></div>
+</section>
+<section id="map" class="endNote mapPair"><div><h2>底圖與復原範圍</h2><p>遊戲採用臺灣總督府編纂、臺灣日日新報社發行的〈一萬分一臺北市全圖〉，1922 年 3 月，國立臺灣歷史博物館藏。影像取自維基共享資源，依政府資料開放授權條款第 1 版使用。遊戲將底圖縮放、截取局部並疊加地名與簡化路線。製圖時，北二中還沒遷入幸町，臺北橋鐵橋和菊元百貨也尚未落成。後來的地點用遊戲圖標標出。</p>
+<p>八處市街保留代表性地標和街道關係，可以進入博物館、茶行、北二中和菊元百貨。建築尺度、店面、招牌與行走距離皆配合遊戲調整。時間從 1936 年 6 月 17 日起算，日夜和星期持續輪替。天色、開門時間及人物行程是遊戲模擬。白鷺車、振興社、工錢案、拳館人物和招式都是虛構。遊戲留影只存下模型畫面。</p>
+<p class="ref"><a href="https://openmuseum.tw/muse/digi_object/f32d4ce8cb12fd2851d20b7d97c979df">開放博物館藏品說明</a><a href="https://commons.wikimedia.org/wiki/File:1922_map_of_Taipei_City.jpg">圖檔與授權標記</a><a href="https://data.gov.tw/license">政府資料開放授權條款</a><a href="taisho/archive/city-1922.jpg">查看全圖</a></p>
+<p><a href="taisho-notes.html">接著讀艋舺龍山寺史料簿</a>　·　<a href="#top">回頁首</a></p></div><a class="sheet" href="taisho/archive/city-1922.jpg"><img width="1280" height="1304" loading="lazy" src="taisho/archive/city-1922.jpg" alt="1922 年臺北市全圖，淡水河在市街西側。點開可放大。"></a></section>
+</div></main></body></html>
