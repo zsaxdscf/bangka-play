@@ -1,0 +1,27 @@
+/* Landscape game coordinates also apply when the phone rotates the stage. */
+#layer.outing{font-size:var(--u);background:#172d2c;color:#fff1cf;isolation:isolate;overflow:hidden;pointer-events:auto}
+#layer.outing:has(.fdPause){background:#091816a8}
+.fdCover,.fdArt,.fdStreet{position:absolute;inset:0;height:100%;width:100%;border:0}
+.fdCover{display:flex;align-items:center;isolation:isolate;background:#152e29}
+.fdArt{z-index:-1;background:linear-gradient(90deg,#0b2728fa 0%,#102827e3 37%,#0f272676 64%,#10282703),linear-gradient(0deg,#071f24a6,transparent 40%),var(--fd-photo) center 46% / cover}
+.fdCover:after{content:'';position:absolute;inset:12em;border:1px solid #fce8ae51;pointer-events:none}
+.fdPaper,.fdPause{position:relative;padding:18em 0;margin-left:max(6%,var(--l));width:62%;max-width:645em;max-height:96%;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;touch-action:pan-y;text-shadow:0 1em 4em #13252288}
+.fdPaper small{display:flex;gap:.9em;align-items:center;font:700 16em/1.2 var(--sans);color:#f7d98a;letter-spacing:.13em}
+.fdPaper small i{display:inline-block;width:2em;height:2px;background:currentColor}
+.fdPaper h2,.fdPause h2{font:800 48em/1.1 var(--cap);letter-spacing:.11em;color:#fff0c8;margin:.28em 0 .37em}
+.fdPaper p,.fdPause p{font:600 19em/1.64 var(--sans);margin:.35em 0 .83em;text-wrap:pretty;max-width:28em}
+.fdPaper p.fdTip{font-size:17em;padding:.56em .86em;border-left:2px solid #e6be73;background:#0a211ed4;color:#fae3af}
+.fdPaper footer,.fdPaper nav,.fdPause footer{display:flex;flex-wrap:wrap;align-items:center;gap:12em}
+.fdPaper footer>*,.fdPause button,.fdPaper nav button{display:inline-flex;justify-content:center;align-items:center;min-height:2.55em;font:700 17em/1.2 var(--sans);color:#faebc7;text-decoration:none;padding:.63em 1.12em;border:1px solid #fae8ae80;border-radius:.23em;background:#123633e3;box-shadow:0 .1em .3em #12190e44;cursor:pointer;letter-spacing:.04em}
+.fdPaper footer>[data-primary],.fdPause [data-primary],.fdPaper .fdPrime{color:#321f13;background:linear-gradient(#ffe7ab,#deb374);border:1px solid #fff3c8;outline:1px solid #dea568;outline-offset:2px}
+.fdPaper nav{margin-top:19em;gap:10em}
+.fdPaper nav button{padding:.5em .7em;border:none;background:#102d2eb8;color:#ffe5a6;text-decoration:underline;text-underline-offset:.32em;font-size:15em}
+.fdPaper button:active,.fdPause button:active{filter:brightness(1.3)}
+.fdPaper .fdNote{font:500 14em/1.6 var(--sans);color:#ebdebf;margin-top:1.1em}
+.fdNote a{color:#fff3d0;text-underline-offset:.24em;display:inline-block;padding:.3em 0}
+.fdPause{margin:0;align-self:center;width:min(82%,555em);padding:24em 35em 30em;background:#143934fa;border:3em double #efcd91}
+.fdPause h2{font-size:31em}
+.fdWait{font:700 18em/1.7 var(--cap)}
+.fdArt.fdNight{filter:brightness(.68) saturate(.78) hue-rotate(8deg)}
+#layer.outing .fdStreet{display:block;pointer-events:auto;container-type:size;background:#101e20;font-size:16px;line-height:normal;text-align:left}
+#stage.narrow .fdPaper{width:75%}

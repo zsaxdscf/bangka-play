@@ -1,0 +1,7 @@
+/* One coordinate space for the game and its menus on a tall desktop. */
+#stage.deskFrame{top:50%;transform-origin:0 50%;transform:translateY(-50%) scale(var(--deskScale));box-shadow:0 0 0 1px #bf955454,0 8px 48px #060402a6}
+body:has(#stage.deskFrame){background:radial-gradient(ellipse at center,#35271c,#171411 74%)}
+#actions #putDown{right:214em;bottom:62em;--dark:#392719dd;--rim:#edbe7d}
+.touch #actions #putDown{min-width:44px;min-height:44px}
+#actions #putDown:disabled{opacity:.47;cursor:default}
+#hud:has(#putDown:not([hidden])) #hint{font-size:max(12px,13.5em);max-width:39%;text-wrap:balance}

@@ -1,0 +1,224 @@
+/* Handwork in the classroom. Layout follows the rotated stage, not the
+   portrait browser viewport. Each exercise shares the regular lesson sheet. */
+#indoors :is(.dkHand,.hwChoice){width:min(100%,931em);height:min(100%,419em);grid-template-rows:16% minmax(0,1fr) 16%}
+#indoors .dkSheet #dkFree{color:#fff6d4;background:#185345;box-shadow:inset 0 0 0 1px #104039,inset 0 0 0 3px #c9af76}
+#indoors .dkHand #dkLesson{grid-template-columns:34% minmax(0,1fr)}
+#indoors .dkHand #dkLesson aside{padding:.45em .9em;gap:.46em;overflow:auto;touch-action:pan-y}
+#indoors .dkHand .dkSpeaker{grid-template-columns:4em auto;gap:.45em}
+#indoors .dkHand .dkFace{width:4em;height:4.4em}
+#indoors .dkHand .dkSpeaker>div+div,#indoors .dkHand .dkNote,#indoors .dkHand .dkRule{line-height:1.44}
+#indoors .dkHand .dkSpeaker>div+div{font-size:.97em}
+#indoors .dkHand .dkDesk{gap:.2em;padding:.34em .74em .3em}
+#indoors .dkHand .dkOp{font-size:.88em;line-height:1.24;text-wrap:balance}
+#indoors .dkHand .dkField{position:relative;place-items:center}
+#indoors .dkHand .dkField svg{display:block;max-width:100%;pointer-events:none}
+#indoors .dkHand .dkField button{padding:0 .35em;min-height:0;min-width:0;font-size:1em;line-height:1.16;white-space:nowrap}
+#indoors .dkHand .dkField button:disabled{opacity:1}
+#indoors .dkHand .dkField button.move{height:100%;color:var(--pine);font-weight:800}
+#indoors .dkHand .dkField button.move.chosen{color:#ffeed0;background:#174a41;box-shadow:inset 0 0 0 2px #e2ae54}
+#indoors .dkHand .dkField button.move:not(.chosen):disabled{color:#89634191;background:#b38b4a22}
+#indoors .dkHand .dkField button:not(:disabled):active{filter:brightness(.87)}
+#indoors .dkHand .dkField button:focus-visible{outline:2px solid #bc461d;outline-offset:1px}
+#indoors .dkHand .dkField .case-caption{font-size:.98em;font-weight:750;text-align:center;color:var(--pine)}
+#indoors .dkHand .dkField .case-detail{font-size:.94em;color:#694526;text-align:center;line-height:1.26}
+#indoors .hwList{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));padding:.64em .94em;gap:.56em .7em}
+#indoors .hwList button{padding:.4em .52em;min-height:0;display:grid;grid-template-columns:37% 1fr;gap:.42em;align-items:center;text-align:left;box-shadow:inset 0 0 0 1px #b88b4b,inset 0 0 0 4px #f6e5ba,0 .11em .28em #71401f21;background:linear-gradient(128deg,#f3ddb1,#fff9e6 67%,#f6e7c6);color:var(--pine);border-radius:.3em;min-width:0}
+#indoors .hwList button>svg{display:block;width:100%;max-height:92%;min-height:0;filter:drop-shadow(1px 2px 1px #59371624)}
+#indoors .hwList span{display:grid;gap:.34em}
+#indoors .hwList b{font:900 1.09em/1.26 var(--serif);letter-spacing:.03em}
+#indoors .hwList small{color:#863c20;font-size:.8em;letter-spacing:.025em}
+#indoors .hwList button:active{transform:translateY(1px);box-shadow:inset 0 0 0 .13em #aa562b}
+#indoors .hwChoice footer strong{font-size:.94em;color:var(--pine)}
+/* Keep the seventh practice and the thirteenth maths entry on one page. */
+#indoors .hwList:has([data-practice=salt]){grid-template-columns:repeat(4,minmax(0,1fr))}
+#indoors .hwList:has([data-practice=salt]) button{grid-template-columns:32% 1fr;padding:.26em .42em;gap:.22em}
+#indoors .hwList:has([data-practice=salt]) b{font-size:1em}
+#indoors .hwList:has([data-practice=salt]) small{line-height:1.24}
+#indoors .dkAlbum>div.dkLongList:has([data-replay=case-salt]){grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,1fr))}
+/* The work board is identical before and after a trial. Only the separate
+   note shows the dishes that grew crystals. Inspection unlocks on success. */
+#indoors .dkHand .salt-table{height:100%;display:grid;grid-template-columns:1.22fr repeat(6,minmax(0,1fr));grid-template-rows:1.25fr repeat(3,1fr);background:#fff4d6;box-shadow:inset 0 0 0 1px #98794f;border-radius:.28em;overflow:hidden}
+#indoors .salt-table>*{min-width:0;min-height:0;display:grid;place-items:center}
+#indoors .salt-table :is(.salt-count,.salt-vial){background:linear-gradient(#ffeab7,#fff2cb 86%,#f8cb78 87%,#b67839 94%,#774522 95%);color:#654126;box-shadow:none;padding:0 0 3px;border-radius:0}
+#indoors .salt-table .salt-count{font-size:.92em;line-height:1.15;font-weight:800;text-align:center}
+#indoors .dkField .salt-table .salt-vial[aria-pressed=true]{background:#ffdd92;box-shadow:inset 0 0 0 2px #a43a23}
+#indoors .salt-table svg{width:100%;height:100%;min-height:0}
+#indoors .salt-dish{border-bottom:1px solid var(--hair);background:#f6e7bf}
+#indoors .salt-dish.crystals{background:#ffda83}
+#indoors .salt-dish svg{max-height:22cqh}
+#indoors .dkHand .dkField button.salt-cell{height:100%;width:100%;position:relative;background:none;box-shadow:none;color:#926d38;padding:0;border-radius:0;isolation:isolate;font-size:1.24em}
+#indoors .salt-cell::before{content:"";position:absolute;inset:5% 4%;background:linear-gradient(#fffdee,#f6e6be);box-shadow:inset 0 0 0 1px #c9a775,inset 0 -2px #dbc18d;border-radius:4px;z-index:-1}
+#indoors .salt-cell[aria-pressed=true]::before{background:linear-gradient(#24665c,#14483f);box-shadow:inset 0 0 0 1px #123e36}
+#indoors .salt-cell svg{height:63%;position:absolute}
+#indoors .salt-result{display:flex;align-items:center;gap:.36em}
+#indoors .salt-result svg{width:4.1em;max-height:3em}
+@container(max-width:680px){
+  #indoors .hwList:has([data-practice=salt]) button{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;justify-items:center;text-align:center}
+  #indoors .hwList:has([data-practice=salt]) span{gap:.08em}
+  #indoors .dkLongList:has([data-replay=case-salt]) button{padding-inline:.34em;gap:.24em}
+}
+/* A square on the left represents the stamp. The larger one is the cloth. */
+#indoors .dkHand [data-board=melon]{grid-template-columns:63% 37%;grid-template-rows:74% 26%;column-gap:0}
+#indoors .dkHand .loom{grid-area:1/1/3/2;display:grid;grid-template-columns:43% 57%;align-items:center;justify-items:center}
+#indoors .dkHand .loom :is(.wheels,.sample){display:flex;align-items:center;flex-direction:column;gap:.27em;min-width:0}
+#indoors .dkHand .loom small{font:700 .85em/1.22 var(--serif);color:var(--pine);white-space:nowrap}
+#indoors .dkHand .press-blocks{display:grid;grid-template-columns:repeat(2,1fr);width:min(67cqh,23.5cqw);box-shadow:0 2px 4px #4e2d1d4c}
+#indoors .dkHand .block{position:relative;aspect-ratio:1}
+#indoors .dkHand .block.used:after{content:"";position:absolute;inset:1px;border:2px solid #ffdf7d}
+#indoors .dkHand .textile{position:relative;width:min(86cqh,34cqw);box-shadow:0 2px 6px #3420144d}
+#indoors .dkHand .textile svg,#indoors .dkHand .block svg{width:100%}
+#indoors .dkHand .fabric-seams{position:absolute;inset:0}
+#indoors .dkHand .textile.counted{grid-area:1/1/3/3;width:min(96cqh,97cqw)}
+#indoors .dkHand .loom-controls{height:100%;max-width:84%;display:grid;grid-template-rows:repeat(3,1fr);gap:.24em}
+#indoors .dkHand .loom-controls button{display:flex;align-items:center;justify-content:center;gap:.62em}
+#indoors .dkHand .loom-controls svg{width:1.78em;max-height:90%}
+#indoors .dkHand [data-board=melon] .case-detail{height:84%;max-width:84%;align-self:end}
+#indoors .dkHand [data-board=melon] .case-detail button{width:100%}
+/* Dried ink and reversed impressions. Keep all five cards visible. */
+#indoors .dkHand [data-board=type]{grid-template-columns:minmax(0,1fr) 20%;grid-template-rows:minmax(0,1fr) 20%;gap:.34em}
+#indoors .dkHand .proof-set{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.36em;height:100%}
+#indoors .dkHand .proof-card{display:grid;grid-template-rows:minmax(0,1fr) 24%;min-height:0;min-width:0;gap:.3em;text-align:center}
+#indoors .dkHand .proof-card .turn-sheet{display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;min-height:0;padding:.25em .1em;gap:.1em;background:linear-gradient(110deg,#fff4d2,#fff9e5 60%,#f3dda9);box-shadow:inset 0 0 0 1px #b6965e,0 2px 3px #6b482c26;border-radius:.12em}
+#indoors .dkHand .turn-sheet svg{width:90%;min-height:0;max-height:60%}
+#indoors .dkHand .turn-sheet b{font:800 min(3.17cqw,9.1cqh)/1.14 var(--serif);color:var(--pine);white-space:nowrap;letter-spacing:0}
+#indoors .dkHand .turn-sheet :is(em,i,small){display:block;line-height:1.14;font-size:.88em;font-style:normal;color:#803c22;font-weight:650;letter-spacing:0;white-space:nowrap}
+#indoors .dkHand .turn-sheet .ghost{transform:scaleX(-1) rotate(-7deg);font:900 min(3em,23cqh)/1 var(--serif);color:#38453a;opacity:.87}
+#indoors .dkHand .flipped .turn-sheet{background:repeating-linear-gradient(85deg,#0001 0 1px,transparent 1px 6px),#eed9b7}
+#indoors .dkHand .proof-order{display:grid;grid-template-columns:auto repeat(5,minmax(0,1fr)) auto;align-items:center;height:100%;gap:.19em}
+#indoors .dkHand .proof-order :is(span,button.move){font-size:.93em;padding-inline:.05em}
+#indoors .dkHand [data-board=type] .case-detail{height:100%;display:grid;align-items:center}
+#indoors .dkHand [data-board=type]:has(.ordered) .case-detail{grid-column:1/-1}
+#indoors .dkHand .ordered .turn-sheet em{white-space:normal;font-size:.78em}
+#indoors .dkHand .ordered mark{background:#eed69c;color:#ac2f1b}
+#indoors .dkHand .ordered strong{align-self:center;color:var(--pine);font-size:.9em}
+/* Line of sight */
+#indoors .dkHand .yard{display:flex;height:100%;align-items:center;justify-content:space-evenly;gap:3cqw}
+#indoors .dkHand .yard-map{width:min(50cqw,88cqh);display:grid;gap:1.5cqh}
+#indoors .dkHand .witness-posts{display:grid;grid-template-columns:repeat(3,1fr);height:17cqh;gap:.34em;text-align:center;align-items:center;color:var(--pine)}
+#indoors .dkHand .yard-inner{position:relative;aspect-ratio:240/220}
+#indoors .dkHand .yard-inner svg{width:100%}
+#indoors .dkHand .yard-inner .seat{position:absolute;transform:translate(-50%,-50%);display:grid;place-items:center;aspect-ratio:1;width:19.5%;padding:0;border-radius:50%;background:radial-gradient(circle at 35% 26%,#fff8dc,#ebd4a2);color:#203c36;box-shadow:inset 0 0 0 1px #6c4626,0 2px 2px #63472845;font:700 min(1.08em,8cqh)/1 Georgia,serif}
+#indoors .dkHand .yard-inner .seat.red{background:radial-gradient(circle at 34% 19%,#f48959,#b53620 48%,#6a1c14);color:#fff8d8;box-shadow:0 1px 2px #4e261b80,inset 0 0 0 1px #692518}
+#indoors .dkHand .yard-readout{display:grid;gap:.52em;max-width:43%;text-align:center;color:var(--pine);font-size:.98em;line-height:1.42}
+#indoors .dkHand .yard-readout b{background:#d8dfbd;box-shadow:inset 0 0 0 1px #b3ae76;padding:.36em .48em;text-wrap:balance}
+#indoors .dkHand .yard-readout b.blocked{background:#f5d4b0;color:#8b291e}
+#indoors .dkHand .yard-readout p{margin:0;font-size:.91em}
+#indoors .dkHand .screen-keys{display:flex;justify-content:center;align-items:stretch;gap:.23em;height:min(2.68em,20cqh)}
+#indoors .dkHand .screen-keys button.move{padding:.14em .35em;font-size:.97em}
+/* Cutting the paper and actually assembling the pool */
+#indoors .dkHand .blue-sheet{position:relative;width:min(98cqw,151cqh);aspect-ratio:8/5;box-shadow:0 2px 5px #35211455}
+#indoors .dkHand :is(.blue-sheet,.pool-cutting) svg{width:100%}
+#indoors .dkHand .blue-sheet button.cut-point{position:absolute;width:12.5%;height:20%;display:grid;place-items:center;background:none;box-shadow:none;transform:translateY(-50%);padding:0}
+#indoors .dkHand .cut-point i{display:block;height:32%;aspect-ratio:1;border-radius:50%;background:#20535a;outline:1.3px solid #fcf6d8;box-shadow:0 0 0 2px #14353499}
+#indoors .dkHand .cut-point.pinned i{height:41%;background:#ffde73;outline-color:#603c1e;box-shadow:0 0 0 2px #ffefaece}
+#indoors .dkHand [data-board=poolplan]:has(.pool-cutting){grid-template-columns:65% minmax(0,1fr);grid-template-rows:22% minmax(0,1fr)}
+#indoors .dkHand .pool-cutting{grid-area:1/1/3/2;width:min(99%,151cqh);border:1px solid var(--hair);box-shadow:0 2px 5px #855a2530}
+#indoors .dkHand .cut-controls{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,minmax(0,1fr));grid-template-areas:"up1 up up2" "left down right" "back back back";gap:.21em;width:90%;height:94%}
+#indoors .dkHand .cut-controls [data-move=back]{grid-area:back}
+#indoors .dkHand .cut-controls [data-move=shift0]{grid-area:left}
+#indoors .dkHand .cut-controls [data-move=shift1]{grid-area:right}
+#indoors .dkHand .cut-controls [data-move=shift2]{grid-area:up}
+#indoors .dkHand .cut-controls [data-move=shift3]{grid-area:down}
+#indoors .dkHand .cut-controls button.move:not(:first-child){padding:0;font-size:1.52em;line-height:1}
+#indoors .dkHand .made-pool{width:min(97%,149cqh);display:grid;align-items:center;grid-template-columns:minmax(0,1fr) 1.4em;gap:.22em .44em}
+#indoors .dkHand .made-pool svg{width:100%;grid-row:2;box-shadow:1px 2px 5px #623d223d}
+#indoors .dkHand :is(.pool-length,.pool-width){color:var(--pine);display:flex;align-items:center;gap:.45em;font:800 .98em/1.2 var(--serif)}
+#indoors .dkHand .pool-width{grid-area:2/2;writing-mode:vertical-rl;height:94%}
+#indoors .dkHand :is(.pool-length,.pool-width):before,#indoors .dkHand :is(.pool-length,.pool-width):after{content:"";background:#ac875b;flex:1;block-size:1px}
+#indoors .dkHand .show-seam{display:inline-flex;align-items:center;min-height:2.1em;gap:.5em;text-align:center;color:var(--pine);font-weight:650;cursor:pointer}
+#indoors .dkHand .show-seam input{width:1.22em;height:1.22em;accent-color:var(--pine);cursor:pointer;appearance:auto}
+#indoors .dkHand .pool-joint{opacity:0}
+#indoors .dkHand .join-visible .pool-lanes{opacity:.05}
+#indoors .dkHand .join-visible .pool-joint{opacity:1}
+/* The window strip is exactly the same width as the five grids below. */
+#indoors .dkHand .rail-desk{width:min(99cqw,161cqh);height:100%;display:grid;grid-template-rows:32% repeat(5,minmax(0,1fr));gap:.5cqh;align-items:stretch;user-select:none}
+#indoors .dkHand .toy-track{position:relative;overflow:hidden;min-height:0;border-radius:.36em .36em 0 0;background:#ecd5ac}
+#indoors .dkHand .toy-track svg{position:absolute;width:100%;bottom:0}
+#indoors .dkHand .window-key{position:absolute;bottom:0;width:64%;display:grid;grid-template-columns:repeat(8,1fr);left:25%}
+#indoors .dkHand .window-key b{font:800 min(1em,5.5cqh)/1 Georgia,serif;text-align:center;color:#ffe6ac;text-shadow:0 1px 1px black;background:#4c311bd9}
+#indoors .dkHand .window-key b.occupied{background:#15493a;color:white}
+#indoors .dkHand .paper-row{display:grid;grid-template-columns:14% 11% 64% 11%;min-height:0;align-items:stretch}
+#indoors .dkHand .tracks{position:relative;display:grid;grid-template-columns:repeat(8,1fr);background:#c9b58659;cursor:grab;touch-action:none}
+#indoors .dkHand .tracks>span{border-right:1px dashed #9d7d5094;display:grid;place-items:center}
+#indoors .dkHand .tracks>span:first-child{border-left:1px dashed #9d7d5094}
+#indoors .dkHand .tracks>span:before{content:'';width:.24em;height:.24em;border-radius:50%;background:#9d794e7f}
+#indoors .dkHand .tracks .in-column{background:#65936e42}
+#indoors .dkHand .tracing{position:absolute;inset-block:1px;display:flex;justify-content:space-between;pointer-events:none;align-items:center;background:linear-gradient(#fff7ddcc 0 45%,#d7b57888 46% 50%,#ffefd2ca 51% 100%);border-radius:3px;box-shadow:inset 0 0 0 1px #b88a50,1px 2px 2px #5436104d}
+#indoors .dkHand .tracks:active{cursor:grabbing}
+#indoors .dkHand .tracks:active .tracing{filter:brightness(1.03);box-shadow:0 0 0 1px #8f5530,1px 2px 5px #5135264d}
+#indoors .dkHand .animal{display:grid;place-items:center;height:100%;background:#fff4d6;border-radius:3px;box-shadow:inset 0 0 0 1px #a88750}
+#indoors .dkHand .animal svg{width:100%;height:100%;max-height:12.1cqh}
+#indoors .dkHand .animal.fitted{background:#d4e5ba;box-shadow:inset 0 0 0 1.4px #508065}
+#indoors .dkHand .backward .tracing{background:#f5d299cc;box-shadow:inset 0 0 0 1px #98351c,1px 2px 2px #6435193b}
+#indoors .dkHand .rail-desk button.ticket-control{display:flex;justify-content:center;align-items:center;gap:0;margin:0 .12em;padding:0;color:#204f42;font:700 1.5em/1 Georgia,serif;background:#fff8e3bd}
+#indoors .dkHand .rail-desk button.ticket-control:disabled:not(.flip-paper){opacity:.4}
+#indoors .dkHand .rail-desk button.flip-paper{font:800 min(.92em,6.7cqh)/1 var(--serif);margin-left:0;gap:.12em;color:#603817;background:#f0d9a6}
+#indoors .dkHand .rail-desk button.flip-paper[aria-pressed=true]{background:#95311f;color:#fff4de}
+#indoors .dkHand .flip-paper small{font-size:.85em}
+#indoors .dkHand .ticket-status{display:none}
+#indoors .dkHand .departed{width:98%;display:flex;align-items:center}
+#indoors .dkHand .departed .paper-row{display:none}
+#indoors .dkHand .departed .toy-track{width:100%;aspect-ratio:1000/243}
+#indoors .dkHand .departed .window-key{display:none}
+/* Folded paper, reference and live result */
+#indoors .dkHand .sakura-mat{height:100%;display:flex;align-items:center;justify-content:space-around;border-radius:.45em;border:2px solid #9e7043;box-shadow:inset 0 0 0 3px #15392f,inset 0 0 0 4px #f1c88f5c,0 3px 7px #713d152b;background:repeating-linear-gradient(110deg,transparent 0 3px,#ffe9ac04 3px 5px),radial-gradient(ellipse at 48% 28%,#326457,#14382f);color:#ffdfab}
+#indoors .dkHand .sakura-mat svg{display:block;width:100%;overflow:visible;filter:drop-shadow(1px 3px 1.2px #041d1b63)}
+#indoors .dkHand .sakura-sample{width:63%;display:flex;justify-content:space-around;align-items:center}
+#indoors .dkHand .sakura-sample>div{width:min(48%,74cqh)}
+#indoors .dkHand .sakura-mat b{display:block;text-align:center;font-size:.92em;line-height:1.32;letter-spacing:.05em;margin-top:.36em}
+#indoors .dkHand .sakura-stack{width:35%}
+#indoors .dkHand .sakura-fold{position:relative;width:min(52cqh,97%);margin-inline:auto}
+#indoors .dkHand .sakura-fold .punch{fill:#ffe4bd9c;stroke:#8c3427;stroke-width:1.25;stroke-dasharray:2 1.6}
+#indoors .dkHand .sakura-fold .cut{fill:#193e35;stroke:#fff4be;stroke-dasharray:none}
+#indoors .dkHand .sakura-fold button.sakura-cut{position:absolute;transform:translate(-50%,-50%);width:31%;aspect-ratio:1;padding:0;box-shadow:none;background:none;border-radius:50%}
+#indoors .dkHand .sakura-fold button[aria-pressed="true"]{box-shadow:0 0 0 2px #ffe39d,inset 0 0 0 1px #943828a8}
+#indoors .dkHand .sakura-help{display:none}
+#indoors .dkHand .sakura-bloom{width:min(95cqh,96cqw)}
+@media(prefers-reduced-motion:no-preference){
+ #indoors .dkHand .rippling{animation:hwRipple 3s ease-in-out infinite alternate}
+ #indoors .dkHand .leaving .trip{animation:hwDepart 2.9s cubic-bezier(.42,.06,.54,.99) both}
+ #indoors .dkHand .leaving .axle{animation:hwRoll 2.9s cubic-bezier(.42,.06,.54,.99)}
+ #indoors .dkHand .sakura-bloom{animation:hwBloom .5s ease-out}
+}
+@keyframes hwDepart{0%,12%,100%{transform:translateX(0)}50%{transform:translateX(-103%);opacity:1}50.1%{opacity:0;transform:translateX(-103%)}50.2%{opacity:0;transform:translateX(103%)}50.3%{opacity:1;transform:translateX(103%)}}
+@keyframes hwRoll{0%,12%{transform:rotate(0)}100%{transform:rotate(-4800deg)}}
+@keyframes hwRipple{from{transform:translateX(-3px);opacity:.47}to{transform:translateX(5px);opacity:.95}}
+@keyframes hwBloom{from{transform:rotate(-25deg) scale(.65);opacity:.1}to{transform:none;opacity:1}}
+@container(max-height:335px){
+ #indoors .dkHand #dkLesson>aside{padding:.3em .7em;gap:.32em}
+ #indoors .dkHand .dkRule,#indoors .dkHand .dkNote,#indoors .dkHand .dkSpeaker>div+div{font-size:.99em;line-height:1.36}
+ #indoors .dkHand .dkFace{width:3.65em;height:3.85em}
+ #indoors .dkHand .dkDesk{padding:.19em .54em}
+ #indoors .dkSheet>footer{gap:.32em}
+ #indoors .dkSheet>footer button{min-width:0;padding-inline:.65em}
+}
+@container(max-width:640px){
+ #indoors .dkHand .dkSpeaker{display:block}
+ #indoors .dkHand .dkSpeaker .dkFace{display:none}
+ #indoors .dkHand .dkSpeaker b{display:inline;margin-right:.4em}
+ #indoors .hwList{gap:.36em;padding:.46em}
+ #indoors .hwList button{grid-template-columns:30% 1fr;gap:.23em}
+ #indoors .hwList small{letter-spacing:0}
+ #indoors .dkHand .screen-keys button.move{font-size:.9em}
+ #indoors .dkSheet>header nav{gap:.38em}
+ #indoors .dkSheet>header nav button{padding-inline:.56em}
+}
+
+/* Six rows keep both columns the same width as the original bound book. */
+#indoors .dkAlbum>div.dkLongList{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(6,minmax(0,1fr));gap:.14em .52em}
+#indoors .dkAlbum .dkLongList>button{line-height:1.1;min-height:0;font-size:.96em;gap:.46em}
+#indoors .dkHand .dkNote{flex-shrink:0}
+#indoors .dkHand[data-state=win] #dkLesson>aside:has(.dkNote:not(:empty)) .dkSpeaker span{display:none}
+#indoors .dkHand[data-state=win] #dkLesson>aside:has(.dkNote:not(:empty)) .dkSpeaker .dkFace{height:3.25em;width:3.42em}
+#indoors .dkHand[data-state=win] #dkLesson>aside:has(.dkNote:not(:empty)) .dkSpeaker{grid-template-columns:3.42em auto}
+#indoors .dkHand .yard-inner .seat{background:#fff3ceab}
+#indoors .dkHand .yard-inner .seat.red{background:radial-gradient(circle at 34% 19%,#f48959,#b53620 48%,#6a1c14)}
+#indoors .dkHand .sakura-fold{width:min(46cqh,94%)}
+@container (max-height:345px) or (max-width:650px){
+  #indoors .dkHand[data-state=win] #dkLesson>aside:has(.dkNote:not(:empty)) .dkSpeaker{display:none}
+  #indoors .dkHand #dkLesson>aside:has(.dkNote:not(:empty)) .dkRule{display:none}
+  #indoors .dkSheet .dkOp{font-size:.87em}
+  #indoors .hwChoice footer span{font-size:.87em}
+  #indoors .dkHand .dkNote{line-height:1.42}
+}
+

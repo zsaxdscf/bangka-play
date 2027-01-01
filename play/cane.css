@@ -1,0 +1,45 @@
+/* In-world props and the chapter's final insert. Distances follow the game's
+   --m scale, including on a rotated phone. */
+.caneProp{pointer-events:none;position:absolute;bottom:calc(100% + 19em);right:8em;display:grid;place-items:center;width:128em;height:128em;isolation:isolate}
+.caneProp:before,.caneSketch:before{content:"";position:absolute;inset:4%;z-index:-1;border-radius:50%;background:radial-gradient(ellipse at 33% 20%,#fff0c3,#edca8f 80%);box-shadow:0 0 0 1.5em #815122,0 0 0 4em #eed491,0 0 0 6em #3b2415,0 8em 20em #1b0a0685,inset 0 0 0 5em #78441725}
+.caneProp img,.caneSketch img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 4em 3em #371a0a80)}
+.caneChoice.paper{width:547em;display:grid;grid-template-columns:158em 1fr;grid-template-rows:166em auto;gap:14em 22em;align-items:center;padding:23em 32em 28em}
+.caneSketch{position:relative;isolation:isolate;display:grid;place-items:center;width:158em;height:158em}
+.caneSketch:before{inset:6%;background:radial-gradient(ellipse at top,#e0b06166,#a25d2a49);box-shadow:0 0 0 1em #9465388c,0 0 0 5em #be874431,inset 0 0 0 5em #ebd09899}
+.caneChoiceText small,.caneDesk aside small{font:800 13em/1.5 var(--serif);color:#894326;letter-spacing:.12em}
+.caneChoice.paper h2{margin:.29em 0 .36em;font-size:25em;letter-spacing:.04em}
+.caneChoice.paper p{font-size:16em;line-height:1.63}
+.caneChoice.paper footer{grid-column:1/-1;gap:12em;padding-top:16em}
+.caneChoice.paper footer button{flex:1;padding:.67em .38em;font-size:16em;min-height:2.96em}
+.caneDesk{position:relative;isolation:isolate;width:654em;height:333em;display:grid;grid-template-columns:389em 1fr;align-items:center;gap:25em;font-family:var(--serif);color:#412615}
+.caneDesk:before{position:absolute;content:"";inset:-8em -12em;background:radial-gradient(ellipse at 91% 34%,#11231cec 0%,#152520d6 27%,transparent 68%);z-index:-3}
+.caneLedger{position:absolute;left:6em;top:20em;width:366em;height:296em;background:repeating-linear-gradient(100deg,#fff1 0 1em,transparent 1em 3em),#293938;box-shadow:inset 0 0 0 4em #242b23,inset 0 0 0 5.25em #dfb668,3em 4em #866837,7em 7em 13em #0e0a06a1;transform:rotate(-6.5deg);z-index:-2}
+.caneLedger b{position:absolute;right:.55em;top:.65em;padding:.6em .31em;writing-mode:vertical-rl;font:700 19em/1.4 var(--cap);letter-spacing:.19em;background:#d2b780;border:1px solid #241a0c}
+.caneSlip{position:relative;display:grid;place-items:center;width:353em;height:271em;margin-left:33em;transform:rotate(2.15deg);background:linear-gradient(90deg,transparent 49%,#9c744125 50%,#fffae55e 50.5%,transparent 54%),repeating-linear-gradient(5deg,#824c1808 0 1em,transparent 1em 3em),radial-gradient(ellipse at 56% 36%,#fff4cf 18%,#ecd5a5 78%,#c39964);box-shadow:0 3em 3em #2b160642,0 15em 32em #150702a3;color:#2b241c}
+.caneSlipGrid{display:flex;flex-direction:row-reverse;align-items:stretch;justify-content:space-between;width:315em;height:234em;border:1.15em solid #9d5836;outline:2.3em solid #9d5836;outline-offset:3em}
+.caneSlipGrid>*{padding:10em 0;margin:0;white-space:nowrap;writing-mode:vertical-rl;text-orientation:upright;display:flex;flex-direction:row;align-items:center;justify-content:flex-start;border-left:1em solid #92543b80;flex:1}
+.caneSlipGrid header{flex:1.24;gap:8em;color:#804128;border-left:2.25em double #a56443}
+.caneSlipGrid header small{font:800 15em/1.15 var(--serif);letter-spacing:.2em}
+.caneSlipGrid header b{font:900 25em/1.12 var(--cap);letter-spacing:.19em}
+.caneSlipGrid p,.caneSlipGrid time{font:700 16em/1.45 var(--serif);letter-spacing:.11em;padding:.84em 0;border-width:1px}
+.caneSlipGrid time{font-size:14em;letter-spacing:.08em;padding-top:1em;border:none;justify-content:center}
+.caneSlipGrid .caneSignature{flex:1.73;gap:7em}
+.caneSignature>*{flex:none;white-space:nowrap}
+.caneSignature span{font:800 14em/1.25 var(--serif);letter-spacing:.21em;color:#753221}
+.caneSignature b{font:900 30em/1.04 var(--cap);letter-spacing:.17em}
+.caneSignature .egretMark{width:68em;height:68em;transform:rotate(-6deg);opacity:.94}
+.caneDesk aside{position:relative;color:#fcede0;text-shadow:0 2em 6em #1a0f06}
+.caneDesk aside small{color:#f2c780;letter-spacing:.23em}
+.caneDesk aside h2{color:#fff1ce;font:900 30em/1.25 var(--cap);letter-spacing:.1em;margin:.19em 0 .41em}
+.caneDesk aside p{font:600 15.5em/1.77 var(--serif);margin:0 0 1.37em;color:#ffedc8}
+.caneDesk aside button{display:block;font:800 16em/1.26 var(--serif);padding:.7em .75em;min-height:2.8em;min-width:11.4em;margin-top:.58em;letter-spacing:.081em;color:#ffe6aa;background:#16352d;border:1px solid #ebc782;box-shadow:inset 0 0 0 2px #121b14,inset 0 0 0 3px #c29662}
+.caneDesk aside button[data-primary]{color:#392310;background:linear-gradient(#ffedb3,#edbf70);border-color:#e1ab54}
+.caneDesk aside button:focus-visible{outline:2px solid white;outline-offset:2px}
+.caneLoupe{position:absolute;left:-273em;top:9em;border-radius:50%;width:241em;height:241em;background:repeating-linear-gradient(7deg,#7d37140c 0 1em,transparent 1em 3em),radial-gradient(circle at 37% 28%,#fff7d7,#f7e1a6 80%);box-shadow:inset 0 0 24em #8f592c81,0 0 0 3em #452811,0 0 0 7em #ca9e5f,0 0 0 9em #583f26,0 16em 43em #100704aa;display:grid;place-items:center}
+.caneLoupe .egretMark{width:172em;height:172em;transform:rotate(-4deg)}
+@media(prefers-reduced-motion:no-preference){
+ .caneProp,.caneChoice,.caneLoupe{animation:caneLift .21s ease-out both}
+ .caneSlip{animation:caneSlide .52s cubic-bezier(.16,.64,.29,1) both}
+ @keyframes caneLift{from{opacity:0;transform:translateY(7em) scale(.96)}}
+ @keyframes caneSlide{from{opacity:0;transform:translate(-45em,-18em) rotate(-7deg)}}
+}
